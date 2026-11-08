@@ -1,34 +1,34 @@
-# Nieuw OS
+# Baryon OS
 
-**Nieuw OS is een zelfstandig besturingssysteem in ontwikkeling, met een eigen kernel, herkenbare desktop en expliciete toegangsrechten voor apps en diensten.** Deze wiki biedt een Nederlandse ingang naar de broncode, ontwerpafspraken en controleerbare testresultaten.
+**Baryon OS is an independent operating system in development, with its own kernel, a familiar desktop and explicit access permissions for apps and services.** This wiki provides an English introduction to the source code, design agreements and verifiable test results.
 
-**Documentatiestand:** 8 november 2026, gebaseerd op [`main` op commit `6e429de`](https://github.com/simonvanieperen/nieuw-os/commit/6e429de98b5c692ccceaa12973818eecb1622062). De bestanden in de repository blijven leidend. Deze wiki is geen automatisch bijgewerkte kopie.
+**Documentation baseline:** 8 November 2026, based on [`main` at commit `6e429de`](https://github.com/simonvanieperen/BaryonOS/commit/6e429de98b5c692ccceaa12973818eecb1622062). **English translation:** 9 November 2026. Repository files remain authoritative. This wiki is not an automatically updated copy.
 
-## Waar begin je?
+## Where to start
 
-| Je wilt… | Lees… |
+| Goal | Read |
 |---|---|
-| Weten wat het project al kan en wat nog openstaat | [Projectstatus en roadmap](https://github.com/simonvanieperen/nieuw-os/wiki/Projectstatus-en-roadmap) |
-| De kernel, diensten en belangrijkste codemappen begrijpen | [Architectuur en codekaart](https://github.com/simonvanieperen/nieuw-os/wiki/Architectuur-en-codekaart) |
-| Zelf bouwen of een bestaande proef reproduceren | [Bouwen en testen](https://github.com/simonvanieperen/nieuw-os/wiki/Bouwen-en-testen) |
-| De afspraken over data, AI, NAS en beveiliging begrijpen | [Privacy en beveiliging](https://github.com/simonvanieperen/nieuw-os/wiki/Privacy-en-beveiliging) |
-| Een wijziging voorbereiden en controleerbaar opleveren | [Ontwikkelwerkwijze](https://github.com/simonvanieperen/nieuw-os/wiki/Ontwikkelwerkwijze) |
-| Bronnen controleren of deze wiki bijwerken | [Bronnen en wikibeheer](https://github.com/simonvanieperen/nieuw-os/wiki/Bronnen-en-wikibeheer) |
+| Understand what already works and what remains open | [Project status and roadmap](https://github.com/simonvanieperen/BaryonOS/wiki/Projectstatus-en-roadmap) |
+| Understand the kernel, services and main source directories | [Architecture and code map](https://github.com/simonvanieperen/BaryonOS/wiki/Architectuur-en-codekaart) |
+| Build the project or reproduce an existing probe | [Building and testing](https://github.com/simonvanieperen/BaryonOS/wiki/Bouwen-en-testen) |
+| Understand the data, AI, NAS and security requirements | [Privacy and security](https://github.com/simonvanieperen/BaryonOS/wiki/Privacy-en-beveiliging) |
+| Prepare a change and deliver a verifiable result | [Development workflow](https://github.com/simonvanieperen/BaryonOS/wiki/Ontwikkelwerkwijze) |
+| Check sources or update this wiki | [Sources and wiki maintenance](https://github.com/simonvanieperen/BaryonOS/wiki/Bronnen-en-wikibeheer) |
 
-## Het productdoel
+## Product objective
 
-Het project bouwt een eigen OS op eigen code. Windows, macOS, Linux, BSD en seL4 leveren geen basiskernel. De eerste ontwikkelomgeving is **x86_64 met UEFI in QEMU**. Rust met `no_std` vormt de kern; afzonderlijke processen en begrensde bevoegdheden scheiden onderdelen. Ontwikkeltools en gecontroleerde bibliotheken zijn wel toegestaan. [Projectafspraken](https://github.com/simonvanieperen/nieuw-os/blob/6e429de98b5c692ccceaa12973818eecb1622062/AGENTS.md)
+The project builds an independent OS using its own code. Windows, macOS, Linux, BSD and seL4 do not supply its base kernel. The initial development environment is **x86_64 with UEFI in QEMU**. Rust with `no_std` forms the core; separate processes and bounded permissions isolate components. Development tools and reviewed libraries are permitted. [Project agreements](https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/AGENTS.md)
 
-De bediening moet vertrouwd zijn: instellen, aanmelden, een bureaublad, taakbalk, zoeken, vensters en sneltoetsen. **Materiaal** is het gegevens- en rechtenmodel achter documenten en gereedschappen. Een eigen huisstijl en herkenbare bediening gaan samen; een bestaande desktopomgeving opnieuw aankleden voldoet niet aan de projectopdracht. [Productrichting](https://github.com/simonvanieperen/nieuw-os/blob/6e429de98b5c692ccceaa12973818eecb1622062/AGENTS.md)
+Interaction should be familiar: setup, login, desktop, taskbar, search, windows and keyboard shortcuts. **Materiaal** is the data and permissions model underlying documents and tools. An original visual identity and recognisable interaction work together; merely restyling an existing desktop environment does not fulfil the project assignment. [Product direction](https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/AGENTS.md)
 
-Persoonlijke opslag is lokaal of, na expliciete keuze, versleuteld op een gekoppelde NAS of bij een externe opslagprovider. Ingebouwde systeem-AI moet uitsluitend op het eigen apparaat werken. De [privacyafspraken](https://github.com/simonvanieperen/nieuw-os/wiki/Privacy-en-beveiliging) beschrijven het gewenste gedrag en de grenzen van het huidige bewijs.
+Personal storage is local or, following an explicit choice, encrypted on a paired NAS or with an external storage provider. Built-in system AI must run exclusively on the user's own device. The [privacy requirements](https://github.com/simonvanieperen/BaryonOS/wiki/Privacy-en-beveiliging) describe the intended behaviour and the limits of current evidence.
 
-## Stand van het project
+## Project status
 
-Het geraadpleegde criteriumregister staat op **41 van 100 gewogen acceptatiepunten**. Dit is een planningsmeter van afzonderlijk aanvaarde functies. Het betekent niet dat 41% van de ontwikkeltijd voorbij is of dat het OS voor 41% veilig is. De volledige dagelijkse gebruiks- en releaseacceptatie is nog open. [Register](https://github.com/simonvanieperen/nieuw-os/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/progress.json) · [Releaseopdracht](https://github.com/simonvanieperen/nieuw-os/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/FULL-TEST-RELEASE.md)
+The consulted criterion register records **41 of 100 weighted acceptance points**. This is a planning indicator for individually accepted functions. It does not mean that 41% of development time has elapsed or that the OS is 41% secure. Full daily-use and release acceptance remain open. [Register](https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/progress.json) · [Release assignment](https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/FULL-TEST-RELEASE.md)
 
-Lees resultaten steeds samen met hun broncommit, testprofiel en beperkingen. Een hosttest, een native QEMU-proef, een fysieke hardwaretest en een menselijke audit bewijzen verschillende zaken. Het toevoegen van deze wiki voert geen nieuwe OS-tests uit en verandert de acceptatiepunten niet.
+Always read results alongside their source commit, test profile and limitations. Host tests, native QEMU probes, physical-hardware tests and human audits demonstrate different things. Creating or translating this wiki does not run new OS tests or change acceptance points.
 
-## Rechtstreeks naar de repository
+## Direct repository links
 
-[Broncode](https://github.com/simonvanieperen/nieuw-os) · [Actuele projectstatus](https://github.com/simonvanieperen/nieuw-os/blob/main/docs/PROJECT-STATE.md) · [Issues](https://github.com/simonvanieperen/nieuw-os/issues) · [Pull requests](https://github.com/simonvanieperen/nieuw-os/pulls) · [GitHub Actions](https://github.com/simonvanieperen/nieuw-os/actions)
+[Source code](https://github.com/simonvanieperen/BaryonOS) · [Current project status](https://github.com/simonvanieperen/BaryonOS/blob/main/docs/PROJECT-STATE.md) · [Issues](https://github.com/simonvanieperen/BaryonOS/issues) · [Pull requests](https://github.com/simonvanieperen/BaryonOS/pulls) · [GitHub Actions](https://github.com/simonvanieperen/BaryonOS/actions)
