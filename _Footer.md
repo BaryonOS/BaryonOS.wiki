@@ -1,0 +1,1 @@
+Nieuw OS · [Home](https://github.com/simonvanieperen/nieuw-os/wiki) · [Bronnen en onderhoud](https://github.com/simonvanieperen/nieuw-os/wiki/Bronnen-en-wikibeheer) · Documentatiestand 8 november 2026, bron [`6e429de`](https://github.com/simonvanieperen/nieuw-os/commit/6e429de98b5c692ccceaa12973818eecb1622062). Projectbronnen en brongebonden bewijs blijven leidend.
