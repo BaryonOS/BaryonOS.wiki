@@ -1,17 +1,17 @@
-### Nieuw OS
+### Baryon OS
 
-- [Home](https://github.com/simonvanieperen/nieuw-os/wiki)
-- [Projectstatus en roadmap](https://github.com/simonvanieperen/nieuw-os/wiki/Projectstatus-en-roadmap)
-- [Architectuur en codekaart](https://github.com/simonvanieperen/nieuw-os/wiki/Architectuur-en-codekaart)
-- [Bouwen en testen](https://github.com/simonvanieperen/nieuw-os/wiki/Bouwen-en-testen)
-- [Privacy en beveiliging](https://github.com/simonvanieperen/nieuw-os/wiki/Privacy-en-beveiliging)
-- [Ontwikkelwerkwijze](https://github.com/simonvanieperen/nieuw-os/wiki/Ontwikkelwerkwijze)
-- [Bronnen en wikibeheer](https://github.com/simonvanieperen/nieuw-os/wiki/Bronnen-en-wikibeheer)
+- [Home](https://github.com/simonvanieperen/BaryonOS/wiki)
+- [Project status and roadmap](https://github.com/simonvanieperen/BaryonOS/wiki/Project-status-and-roadmap)
+- [Architecture and code map](https://github.com/simonvanieperen/BaryonOS/wiki/Architecture-and-code-map)
+- [Building and testing](https://github.com/simonvanieperen/BaryonOS/wiki/Building-and-testing)
+- [Privacy and security](https://github.com/simonvanieperen/BaryonOS/wiki/Privacy-and-security)
+- [Development workflow](https://github.com/simonvanieperen/BaryonOS/wiki/Development-workflow)
+- [Sources and wiki maintenance](https://github.com/simonvanieperen/BaryonOS/wiki/Sources-and-wiki-maintenance)
 
 ### Project
 
-- [Broncode](https://github.com/simonvanieperen/nieuw-os)
-- [Actuele status](https://github.com/simonvanieperen/nieuw-os/blob/main/docs/PROJECT-STATE.md)
-- [Issues](https://github.com/simonvanieperen/nieuw-os/issues)
-- [Pull requests](https://github.com/simonvanieperen/nieuw-os/pulls)
-- [Actions](https://github.com/simonvanieperen/nieuw-os/actions)
+- [Source code](https://github.com/simonvanieperen/BaryonOS)
+- [Current status](https://github.com/simonvanieperen/BaryonOS/blob/main/docs/PROJECT-STATE.md)
+- [Issues](https://github.com/simonvanieperen/BaryonOS/issues)
+- [Pull requests](https://github.com/simonvanieperen/BaryonOS/pulls)
+- [Actions](https://github.com/simonvanieperen/BaryonOS/actions)
