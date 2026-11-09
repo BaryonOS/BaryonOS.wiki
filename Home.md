@@ -8,12 +8,12 @@
 
 | Goal | Read |
 |---|---|
-| Understand what already works and what remains open | [Project status and roadmap](https://github.com/simonvanieperen/BaryonOS/wiki/Projectstatus-en-roadmap) |
-| Understand the kernel, services and main source directories | [Architecture and code map](https://github.com/simonvanieperen/BaryonOS/wiki/Architectuur-en-codekaart) |
-| Build the project or reproduce an existing probe | [Building and testing](https://github.com/simonvanieperen/BaryonOS/wiki/Bouwen-en-testen) |
-| Understand the data, AI, NAS and security requirements | [Privacy and security](https://github.com/simonvanieperen/BaryonOS/wiki/Privacy-en-beveiliging) |
-| Prepare a change and deliver a verifiable result | [Development workflow](https://github.com/simonvanieperen/BaryonOS/wiki/Ontwikkelwerkwijze) |
-| Check sources or update this wiki | [Sources and wiki maintenance](https://github.com/simonvanieperen/BaryonOS/wiki/Bronnen-en-wikibeheer) |
+| Understand what already works and what remains open | [Project status and roadmap](https://github.com/simonvanieperen/BaryonOS/wiki/Project-status-and-roadmap) |
+| Understand the kernel, services and main source directories | [Architecture and code map](https://github.com/simonvanieperen/BaryonOS/wiki/Architecture-and-code-map) |
+| Build the project or reproduce an existing probe | [Building and testing](https://github.com/simonvanieperen/BaryonOS/wiki/Building-and-testing) |
+| Understand the data, AI, NAS and security requirements | [Privacy and security](https://github.com/simonvanieperen/BaryonOS/wiki/Privacy-and-security) |
+| Prepare a change and deliver a verifiable result | [Development workflow](https://github.com/simonvanieperen/BaryonOS/wiki/Development-workflow) |
+| Check sources or update this wiki | [Sources and wiki maintenance](https://github.com/simonvanieperen/BaryonOS/wiki/Sources-and-wiki-maintenance) |
 
 ## Product objective
 
@@ -21,7 +21,7 @@ The project builds an independent OS using its own code. Windows, macOS, Linux, 
 
 Interaction should be familiar: setup, login, desktop, taskbar, search, windows and keyboard shortcuts. **Materiaal** is the data and permissions model underlying documents and tools. An original visual identity and recognisable interaction work together; merely restyling an existing desktop environment does not fulfil the project assignment. [Product direction](https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/AGENTS.md)
 
-Personal storage is local or, following an explicit choice, encrypted on a paired NAS or with an external storage provider. Built-in system AI must run exclusively on the user's own device. The [privacy requirements](https://github.com/simonvanieperen/BaryonOS/wiki/Privacy-en-beveiliging) describe the intended behaviour and the limits of current evidence.
+Personal storage is local or, following an explicit choice, encrypted on a paired NAS or with an external storage provider. Built-in system AI must run exclusively on the user's own device. The [privacy requirements](https://github.com/simonvanieperen/BaryonOS/wiki/Privacy-and-security) describe the intended behaviour and the limits of current evidence.
 
 ## Project status
 
