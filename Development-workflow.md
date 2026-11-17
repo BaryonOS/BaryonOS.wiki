@@ -2,7 +2,7 @@
 
 [Home](Home) · [Building and testing](Building-and-testing)
 
-Baryon OS uses small, traceable changes with explicit interfaces and test evidence bound to its source. This reading guide was prepared on 8 November 2026 from [`6e429de9`](https://github.com/simonvanieperen/BaryonOS/commit/6e429de98b5c692ccceaa12973818eecb1622062). Current repository instructions and contracts remain authoritative. English translation: 9 November 2026. [Project instructions][agents]
+Baryon OS uses small, traceable changes with explicit interfaces and test evidence bound to its source. The historical edition of this reading guide was prepared on 8 November 2026 from [`6e429de9`](https://github.com/BaryonOS/BaryonOS/commit/6e429de98b5c692ccceaa12973818eecb1622062). Current repository instructions and contracts remain authoritative. English translation: 9 November 2026. [Project instructions][agents]
 
 ## Start with the current working state
 
@@ -26,7 +26,7 @@ Work on a short-lived branch or a separate worktree. Distribute independent work
 
 ## Using Graphify
 
-Use only the **hosted Graphify MCP** for `simonvanieperen/BaryonOS` (the repository was formerly named `nieuw-os`). The graph helps locate definitions, callers/callees, file dependencies, impact and associated tests. Before code changes, use `recall` with the affected paths; afterwards, record a durable decision or discovered pitfall in a self-contained `remember` note.
+Use only the **hosted Graphify MCP** for `BaryonOS/BaryonOS` (formerly `simonvanieperen/BaryonOS` and `simonvanieperen/nieuw-os`). The graph helps locate definitions, callers/callees, file dependencies, impact and associated tests. Before code changes, use `recall` with the affected paths; afterwards, record a durable decision or discovered pitfall in a self-contained `remember` note.
 
 Graphify follows the indexed state of `main`. Check the index commit, coverage and results against the actual files on the working branch. A missing graph edge does not prove that no dependency exists. Use text search for literal strings, configuration and unindexed files. Do not create a local Graphify index. [Graphify conventions][agents]
 
@@ -46,12 +46,12 @@ New PRs start as drafts. Keep commits small, verify content preservation and fol
 
 Maintain this wiki as a reading guide: connect explanations to source files, state the reviewed version and update outdated summaries. A wiki edit does not itself provide new OS acceptance points or replace a roadmap or evidence archive.
 
-[agents]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/AGENTS.md
-[state]: https://github.com/simonvanieperen/BaryonOS/blob/main/docs/PROJECT-STATE.md
-[release]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/FULL-TEST-RELEASE.md
-[progress]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/PROGRESS.md
-[task]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/TASK-TEMPLATE.md
-[workflow]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/CODEX-WORKFLOW.md
-[ci-live]: https://github.com/simonvanieperen/BaryonOS/tree/main/.github/workflows
-[ci]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/.github/workflows/ci.yml
-[strategy]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/TEST-STRATEGY.md
+[agents]: https://github.com/BaryonOS/BaryonOS/blob/main/AGENTS.md
+[state]: https://github.com/BaryonOS/BaryonOS/blob/main/docs/PROJECT-STATE.md
+[release]: https://github.com/BaryonOS/BaryonOS/blob/main/docs/FULL-TEST-RELEASE.md
+[progress]: https://github.com/BaryonOS/BaryonOS/blob/main/docs/PROGRESS.md
+[task]: https://github.com/BaryonOS/BaryonOS/blob/main/docs/TASK-TEMPLATE.md
+[workflow]: https://github.com/BaryonOS/BaryonOS/blob/main/docs/CODEX-WORKFLOW.md
+[ci-live]: https://github.com/BaryonOS/BaryonOS/tree/main/.github/workflows
+[ci]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/.github/workflows/ci.yml
+[strategy]: https://github.com/BaryonOS/BaryonOS/blob/main/docs/TEST-STRATEGY.md

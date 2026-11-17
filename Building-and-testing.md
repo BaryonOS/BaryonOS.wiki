@@ -1,8 +1,8 @@
 # Building and testing
 
-[Home](Home) · [Development workflow](Ontwikkelwerkwijze)
+[Home](Home) · [Development workflow](Development-workflow)
 
-This page introduces building and testing the project's own x86_64 kernel with UEFI and QEMU. Commands were checked against source commit [`6e429de9`](https://github.com/simonvanieperen/BaryonOS/commit/6e429de98b5c692ccceaa12973818eecb1622062) on 8 November 2026. No builds or VM tests were performed for this wiki. English translation: 9 November 2026.
+This page introduces building and testing the project's own x86_64 kernel with UEFI and QEMU. The historical command examples were checked against source commit [`6e429de9`](https://github.com/BaryonOS/BaryonOS/commit/6e429de98b5c692ccceaa12973818eecb1622062) on 8 November 2026. No builds or VM tests were performed for this wiki. English translation: 9 November 2026. Current environment requirements and acceptance commands come from the [development guide][development] and [workflow files][ci-live]; use them before running a probe on a newer source.
 
 ## Development environment
 
@@ -59,12 +59,12 @@ Run suites that share build outputs sequentially. Use separate worktrees for ind
 
 For each run, preserve the source commit, configuration, exact command, exit status, logs and artefact hashes. A new execution must not overwrite existing evidence archives. Host tests, a cross-build, a QEMU run and physical-hardware testing remain distinct evidence levels. The [test strategy][strategy] and [current CI configuration][ci-live] determine which additional checks a change requires.
 
-[toolchain]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/rust-toolchain.toml
-[development]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/DEVELOPMENT.md
-[preflight]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/preflight.py
-[build]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/build.py
-[run]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/run.py
-[test]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/test.py
-[u01]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/verification/mature-session-20261102/U01-ACCEPTANCE.md
-[strategy]: https://github.com/simonvanieperen/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/TEST-STRATEGY.md
-[ci-live]: https://github.com/simonvanieperen/BaryonOS/blob/main/.github/workflows/ci.yml
+[toolchain]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/rust-toolchain.toml
+[development]: https://github.com/BaryonOS/BaryonOS/blob/main/docs/DEVELOPMENT.md
+[preflight]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/preflight.py
+[build]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/build.py
+[run]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/run.py
+[test]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/test.py
+[u01]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/verification/mature-session-20261102/U01-ACCEPTANCE.md
+[strategy]: https://github.com/BaryonOS/BaryonOS/blob/main/docs/TEST-STRATEGY.md
+[ci-live]: https://github.com/BaryonOS/BaryonOS/blob/main/.github/workflows/ci.yml
