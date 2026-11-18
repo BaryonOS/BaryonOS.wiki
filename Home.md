@@ -15,6 +15,13 @@
 | Prepare a change and deliver a verifiable result | [Development workflow](https://github.com/BaryonOS/BaryonOS/wiki/Development-workflow) |
 | Check sources or update this wiki | [Sources and wiki maintenance](https://github.com/BaryonOS/BaryonOS/wiki/Sources-and-wiki-maintenance) |
 
+## Concepts and terminology
+
+- Start here: [What is Baryon OS?](https://github.com/BaryonOS/BaryonOS/wiki/What-is-Baryon-OS) · [Why Baryon?](https://github.com/BaryonOS/BaryonOS/wiki/Why-Baryon) · [FAQ](https://github.com/BaryonOS/BaryonOS/wiki/FAQ)
+- Understand the design: [Architecture Overview](https://github.com/BaryonOS/BaryonOS/wiki/Architecture-Overview) · [Material](https://github.com/BaryonOS/BaryonOS/wiki/Material) · [Security Model](https://github.com/BaryonOS/BaryonOS/wiki/Security-Model)
+- Follow the direction: [Roadmap Explained](https://github.com/BaryonOS/BaryonOS/wiki/Roadmap-Explained) · [Privacy and Local-first](https://github.com/BaryonOS/BaryonOS/wiki/Privacy-and-Local-first) · [Research Tracks](https://github.com/BaryonOS/BaryonOS/wiki/Research-Tracks)
+- Try and contribute: [Build and Run](https://github.com/BaryonOS/BaryonOS/wiki/Build-and-Run) · [Testing and Evidence](https://github.com/BaryonOS/BaryonOS/wiki/Testing-and-Evidence) · [Repository Guide](https://github.com/BaryonOS/BaryonOS/wiki/Repository-Guide) · [Glossary](https://github.com/BaryonOS/BaryonOS/wiki/Glossary)
+
 ## Product objective
 
 The project builds an independent OS using its own code. Windows, macOS, Linux, BSD and seL4 do not supply its base kernel. The initial development environment is **x86_64 with UEFI in QEMU**. Rust with `no_std` forms the core; separate processes and bounded permissions isolate components. Development tools and reviewed libraries are permitted. [Project agreements](https://github.com/BaryonOS/BaryonOS/blob/main/AGENTS.md)
