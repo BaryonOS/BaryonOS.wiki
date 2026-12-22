@@ -1,8 +1,14 @@
 # Project status and roadmap
 
-[Back to the home page](Home)
+[Back to the home page](https://github.com/BaryonOS/BaryonOS/wiki/Home)
 
 **Current authority:** execution status, acceptance and the roadmap are maintained in the repository sources below. This wiki is a reading guide and keeps no separate score, accepted-criterion list or open-status register. Its earlier assessment remains available in the existing Wiki Git history.
+
+## Three ways to read a result
+
+- **Can the user complete the task?** Start with [release requirements](https://github.com/BaryonOS/BaryonOS/wiki/Release-and-acceptance). Check for an integrated workflow and what happens on refusal, failure and restart.
+- **What did the test establish?** Follow the [evidence guide](https://github.com/BaryonOS/BaryonOS/wiki/Testing-and-Evidence) to identify the build, environment and observed outcome.
+- **Where is remaining work tracked?** Use the [current checkpoint](https://github.com/BaryonOS/BaryonOS/blob/main/docs/PROJECT-STATE.md) and the delivery review in the [criterion register](https://github.com/BaryonOS/BaryonOS/blob/main/docs/progress.json). A dated [overview](https://github.com/BaryonOS/BaryonOS/blob/main/docs/STATUS.md) may precede later integration results.
 
 ## Fixed product rubric
 

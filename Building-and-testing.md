@@ -1,12 +1,14 @@
 # Building and testing
 
-[Home](Home) · [Development workflow](Development-workflow)
+[Home](https://github.com/BaryonOS/BaryonOS/wiki/Home) · [Development workflow](https://github.com/BaryonOS/BaryonOS/wiki/Development-workflow)
 
-This page introduces building and testing the project's own x86_64 kernel with UEFI and QEMU. The historical command examples were checked against source commit [`6e429de9`](https://github.com/BaryonOS/BaryonOS/commit/6e429de98b5c692ccceaa12973818eecb1622062) on 8 November 2026. No builds or VM tests were performed for this wiki. English translation: 9 November 2026. Current environment requirements and acceptance commands come from the [development guide][development] and [workflow files][ci-live]; use them before running a probe on a newer source.
+Check the [licence for the selected revision](https://github.com/BaryonOS/BaryonOS/blob/main/LICENSING.md) and follow the [current development guide][development] in an authorised environment. This page outlines the project's x86_64 UEFI and QEMU path. The examples describe disposable VM experiments. Never attach a host disk as the test drive.
+
+The earlier guide used revision [6e429de9](https://github.com/BaryonOS/BaryonOS/commit/6e429de98b5c692ccceaa12973818eecb1622062). Tool versions and command links below follow the current source. Historical evidence retains its original revision.
 
 ## Development environment
 
-The baseline uses Python 3, Git, QEMU for x86_64 and a matching OVMF CODE/VARS pair. The root toolchain is pinned to Rust **1.90.0**, with `rustfmt`, `clippy`, `x86_64-unknown-uefi` for the loader and `x86_64-unknown-none` for the kernel. Linux host tests also require a working C linker; the documented Windows route uses MSVC. Always check separate workspaces for their own requirements. [Toolchain][toolchain] · [Environment guide][development]
+The development environment uses Python 3, Git, QEMU for x86_64 and a matching OVMF CODE/VARS pair. The root toolchain is pinned to Rust **1.100.0**, with `rustfmt`, `clippy`, `x86_64-unknown-uefi` for the loader and `x86_64-unknown-none` for the kernel. Linux host tests also require a working C linker; the documented Windows route uses MSVC. Always check separate workspaces for their own requirements. [Toolchain][toolchain] · [Environment guide][development]
 
 Use the existing development environment. If firmware is missing, `OS_OVMF_CODE` and `OS_OVMF_VARS` may point to two files from the same appropriate firmware build. Do not set a global Cargo target for the entire repository: host tests and the two cross-targets serve different purposes.
 
@@ -53,18 +55,22 @@ This route uses synthetic disposable volumes. The complete M6c/M6d gate, crash p
 
 The ordinary desktop build uses `--kernel-feature native-window-session`; the separate `native-window-session-probe` profile belongs to the automated recovery probe. For that broader route, follow the [U01 acceptance dossier][u01] and the current workflow, including its required firmware and ROM paths.
 
+## Interpret the result
+
+The [release profiles](https://github.com/BaryonOS/BaryonOS/wiki/Release-and-acceptance) specify different device and memory configurations. Check the launcher result against the expected kernel markers and the documented raw QEMU smoke exit code of 33 in the [execution instructions](https://github.com/BaryonOS/BaryonOS/blob/main/AGENTS.md). The wrapper's own exit code is a separate observation.
+
 ## Preserve evidence
 
 Run suites that share build outputs sequentially. Use separate worktrees for independent parallel work and keep writable VM images outside synchronised directories. Do not attach real host disks to these probes.
 
 For each run, preserve the source commit, configuration, exact command, exit status, logs and artefact hashes. A new execution must not overwrite existing evidence archives. Host tests, a cross-build, a QEMU run and physical-hardware testing remain distinct evidence levels. The [test strategy][strategy] and [current CI configuration][ci-live] determine which additional checks a change requires.
 
-[toolchain]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/rust-toolchain.toml
+[toolchain]: https://github.com/BaryonOS/BaryonOS/blob/main/rust-toolchain.toml
 [development]: https://github.com/BaryonOS/BaryonOS/blob/main/docs/DEVELOPMENT.md
-[preflight]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/preflight.py
-[build]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/build.py
-[run]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/run.py
-[test]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/tools/test.py
+[preflight]: https://github.com/BaryonOS/BaryonOS/blob/main/tools/preflight.py
+[build]: https://github.com/BaryonOS/BaryonOS/blob/main/tools/build.py
+[run]: https://github.com/BaryonOS/BaryonOS/blob/main/tools/run.py
+[test]: https://github.com/BaryonOS/BaryonOS/blob/main/tools/test.py
 [u01]: https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/docs/verification/mature-session-20261102/U01-ACCEPTANCE.md
 [strategy]: https://github.com/BaryonOS/BaryonOS/blob/main/docs/TEST-STRATEGY.md
 [ci-live]: https://github.com/BaryonOS/BaryonOS/blob/main/.github/workflows/ci.yml

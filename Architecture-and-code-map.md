@@ -6,6 +6,10 @@
 
 Baryon OS uses its own Rust kernel, its own UEFI loader and separate system services. The initial execution target is x86_64 in QEMU. The project assignment requires an independent implementation; Rust/LLVM, firmware, emulation and reviewed libraries are development resources. See the [project instructions](https://github.com/BaryonOS/BaryonOS/blob/main/AGENTS.md).
 
+## Follow the current implementation
+
+Start with the [architecture overview](https://github.com/BaryonOS/BaryonOS/wiki/Architecture-Overview) and the [current source map](https://github.com/BaryonOS/BaryonOS/wiki/Repository-Guide). For a desktop task, follow [session start](https://github.com/BaryonOS/BaryonOS/blob/main/docs/contracts/NATIVE-DESKTOP-INIT.md), [input](https://github.com/BaryonOS/BaryonOS/blob/main/docs/implementation/NATIVE-INPUT.md), [the compositor](https://github.com/BaryonOS/BaryonOS/blob/main/docs/implementation/NATIVE-COMPOSITOR.md) and [the clipboard](https://github.com/BaryonOS/BaryonOS/blob/main/docs/implementation/NATIVE-CLIPBOARD.md) through to the [SDK](https://github.com/BaryonOS/BaryonOS/blob/main/sdk/README.md). Use the [networking guide](https://github.com/BaryonOS/BaryonOS/wiki/Networking-and-privacy) for the distinction between an early synthetic peer, configured network access and authenticated transport. A service directory or historical limit alone cannot establish what an ordinary product build includes.
+
 ## Layers and permissions
 
 The loader transfers validated boot information to the kernel. The kernel manages the privilege boundary, memory and processes. A **capability** is a bounded permission for a particular object; **IPC** is communication between processes using messages. The capability engine processes permissions and messages without reading user pointers itself. The [syscall boundary](https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/kernel/src/m2/m3/m4.rs) separately validates and copies user data.
@@ -15,6 +19,8 @@ Services receive task-specific permissions. Networking has its own service path;
 Materiaal is the data and permissions model. Under the current assignment, the shell follows familiar desktop conventions, including windows, a taskbar and search. Older proposals requiring an entirely unfamiliar desktop are not the current product direction.
 
 ## Source code map
+
+The table below preserves the November snapshot.
 
 | Component | Source entry point | Responsibility |
 |---|---|---|
@@ -31,6 +37,8 @@ Materiaal is the data and permissions model. Under the current assignment, the s
 | Quantum execution | [`experiments/quantum/native/src/lib.rs`](https://github.com/BaryonOS/BaryonOS/blob/6e429de98b5c692ccceaa12973818eecb1622062/experiments/quantum/native/src/lib.rs) | Bounded local qsim adapter, separate from the broader host probe. |
 
 ## Important implementation limits
+
+The following observations apply to the pinned historical revision only.
 
 The document volume uses FNV checksums to recognise accidental corruption and interrupted writes. This provides no encryption, authenticity or rollback protection. The presence of a key service does not automatically close the separate criterion for authenticated personal storage.
 

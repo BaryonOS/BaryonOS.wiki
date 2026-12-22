@@ -1,6 +1,6 @@
 # Development workflow
 
-[Home](Home) · [Building and testing](Building-and-testing)
+[Home](https://github.com/BaryonOS/BaryonOS/wiki/Home) · [Building and testing](https://github.com/BaryonOS/BaryonOS/wiki/Building-and-testing)
 
 Baryon OS uses small, traceable changes with explicit interfaces and test evidence bound to its source. The historical edition of this reading guide was prepared on 8 November 2026 from [`6e429de9`](https://github.com/BaryonOS/BaryonOS/commit/6e429de98b5c692ccceaa12973818eecb1622062). Current repository instructions and contracts remain authoritative. English translation: 9 November 2026. [Project instructions][agents]
 
@@ -26,7 +26,7 @@ Work on a short-lived branch or a separate worktree. Distribute independent work
 
 ## Using Graphify
 
-Use only the **hosted Graphify MCP** for `BaryonOS/BaryonOS` (formerly `simonvanieperen/BaryonOS` and `simonvanieperen/nieuw-os`). The graph helps locate definitions, callers/callees, file dependencies, impact and associated tests. Before code changes, use `recall` with the affected paths; afterwards, record a durable decision or discovered pitfall in a self-contained `remember` note.
+Use only the **hosted Graphify MCP** for `BaryonOS/BaryonOS`. The graph helps locate definitions, callers/callees, file dependencies, impact and associated tests. Before code changes, use `recall` with the affected paths; afterwards, record a durable decision or discovered pitfall in a self-contained `remember` note.
 
 Graphify follows the indexed state of `main`. Check the index commit, coverage and results against the actual files on the working branch. A missing graph edge does not prove that no dependency exists. Use text search for literal strings, configuration and unindexed files. Do not create a local Graphify index. [Graphify conventions][agents]
 
@@ -39,6 +39,12 @@ Graphify follows the indexed state of `main`. Check the index commit, coverage a
 5. Have the lead agent maintain the checkpoint and existing progress assessment. Only fully demonstrated criterion evidence earns points.
 
 Use the [current workflow files][ci-live] for changing CI commands and runner settings. The [reviewed CI snapshot][ci] contains separate host and QEMU jobs; this wiki does not declare their current execution status successful. The [test strategy][strategy] describes the boundaries of each evidence level.
+
+## Checking a pull request
+
+Check the [contribution terms](https://github.com/BaryonOS/BaryonOS/wiki/Licensing-and-contributions) first. Review the exact change and its base. The [repository rules](https://github.com/BaryonOS/BaryonOS/blob/main/AGENTS.md), [CI guide](https://github.com/BaryonOS/BaryonOS/blob/main/docs/CI.md) and [workflow definitions](https://github.com/BaryonOS/BaryonOS/tree/main/.github/workflows) describe draft review, privacy checks, applicable gates and the protected merge queue. A successful check belongs to a particular commit. After integration, confirm that the intended change actually appears on the target branch.
+
+The [assessment records](https://github.com/BaryonOS/BaryonOS/tree/main/docs/progress/assessments) explain work that leaves the score unchanged. Formal acceptance uses the [rubric](https://github.com/BaryonOS/BaryonOS/blob/main/docs/PROGRESS.md). Changes to a wiki page alone supply no evidence of OS behaviour.
 
 ## Integration and maintenance
 

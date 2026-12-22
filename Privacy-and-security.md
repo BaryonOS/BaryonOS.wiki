@@ -6,6 +6,16 @@
 
 Historical editorial baseline: 8 November 2026, [`6e429de`](https://github.com/BaryonOS/BaryonOS/commit/6e429de98b5c692ccceaa12973818eecb1622062); English translation: 9 November 2026. The [current binding privacy contract](https://github.com/BaryonOS/BaryonOS/blob/main/docs/LOCAL-PRIVACY-CONTRACT.md) is authoritative; [accepted project decisions](https://github.com/BaryonOS/BaryonOS/blob/main/docs/DECISIONS.md) record revisions and their scope.
 
+## Follow a permission through a task
+
+The [privacy contract](https://github.com/BaryonOS/BaryonOS/blob/main/docs/LOCAL-PRIVACY-CONTRACT.md) covers offline use, normal authorised connections and recovery. Section 5.1 adds external observability. A disclosure test checks both who received content and whether other signals could identify the same person or installation across contexts.
+
+- [Apps and grants](https://github.com/BaryonOS/BaryonOS/wiki/Apps-and-permissions) explains what remains after revocation.
+- [Personal storage](https://github.com/BaryonOS/BaryonOS/wiki/Personal-storage) follows an offline edit between devices.
+- [Networking and privacy](https://github.com/BaryonOS/BaryonOS/wiki/Networking-and-privacy) separates permission from server identity.
+- [Local AI](https://github.com/BaryonOS/BaryonOS/wiki/Local-AI-and-quantum) separates model delivery from inference.
+- [Updates and trust](https://github.com/BaryonOS/BaryonOS/wiki/Updates-and-trust) distinguishes a test chain from release authority.
+
 ## Where may data be stored?
 
 | Storage location | Requirement |
